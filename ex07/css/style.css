@@ -1,0 +1,104 @@
+* {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            color: #111;
+            font-size: 13.5px;
+            line-height: 1.5;
+        }
+
+        /* Khung trang */
+        .khung-km {
+            width: 860px;
+            background-color: #FFFFFF;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+        }
+
+        /* Dải tiêu đề chính */
+        .khung-km header {
+            background-color: #C8102E;
+            color: #FFFFFF;
+            padding: 14px;
+            text-align: center;
+        }
+
+        .khung-km header h1 {
+            font-size: 21px;
+            font-weight: bold;
+        }
+
+        /* Dải tiêu đề phụ */
+        .dai-phu {
+            background-color: #FBE3E8;
+            color: #C8102E;
+            font-weight: 700;
+            padding: 7px;
+            text-align: center;
+            font-size: 13px;
+            text-transform: uppercase;
+        }
+
+        /* Lưới 2 cột có đường kẻ dọc ở giữa */
+        .noi-dung {
+            display: grid;
+            grid-template-columns: 1fr 1px 1fr;
+            padding: 18px 22px 26px 22px;
+            column-gap: 18px;
+            row-gap: 16px;
+        }
+
+        /* Vạch kẻ dọc giữa */
+        .vach-ngan {
+            background-color: #e0e0e0;
+            width: 1px;
+            height: 100%;
+        }
+
+        /* Ảnh nổi góc phải để chữ ôm quanh xuống dưới đáy ảnh */
+        .anh-san-pham {
+            float: right;
+            width: 175px;
+            margin-left: 12px;
+            margin-bottom: 6px;
+        }
+
+        /* Tiêu đề từng mục */
+        .tieu-de-muc {
+            color: #C8102E;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 6px;
+            margin-top: 14px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .tieu-de-muc:first-of-type {
+            margin-top: 0;
+        }
+
+        .tieu-de-muc::before {
+            content: "□";
+            font-size: 13px;
+            font-weight: normal;
+        }
+
+        ul {
+            padding-left: 18px;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
