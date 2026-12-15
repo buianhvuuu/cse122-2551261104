@@ -1,0 +1,20 @@
+# CSE122 - Phát triển ứng dụng Web cơ bản
+
+- **Sinh viên:** Bùi Anh Vũ (2551261104)
+- **Lớp:** K67 Trí tuệ nhân tạo 02
+- **Repository:** `cse122-2551261104`
+
+## Danh sách bài tập
+
+| Thư mục | Tên bài tập | Công nghệ |
+| :--- | :--- | :--- |
+| `ex01/` | Bài 01: Trang thơ "Bốn mùa" | HTML5, CSS3 |
+| `ex02/` | Bài 02: Quảng cáo tour du lịch "Hành trình Trung Hoa" | HTML5, CSS3 |
+| `ex03/` | Bài 03: Trang giới thiệu Di sản Vịnh Hạ Long | HTML5, CSS3 |
+| `ex04/` | Bài 04: Trang giới thiệu thành phố Đà Nẵng | HTML5, CSS3 |
+| `ex05/` | Bài 05: Trang giới thiệu Công ty Hoa tươi Nhân Ái | HTML5, CSS3 |
+| `ex06/` | Bài 06: Bảng danh sách "Các món ngon Hà Nội" | HTML5, CSS3 |
+| `ex07/` | Bài 07: Trang chương trình khuyến mãi dầu gội Double Rich | HTML5, CSS3 |
+| `ex08/` | Bài 08: Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?" | HTML5, CSS3 |
+| `ex09/` | Bài 09: Trang Hồ sơ cá nhân trực tuyến (CV Online) | HTML5, CSS3 |
+| `ex25/` | Bài 25: Trang du lịch với Navbar & Grid | HTML5, CSS3, Bootstrap 5.3 |
