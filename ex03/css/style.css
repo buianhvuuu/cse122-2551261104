@@ -1,23 +1,32 @@
+:root {
+    --bg-top: #7ec8e3;
+    --bg-bottom: #0a5c8a;
+    --primary-color: #0b3d5c;
+    --text-color: #222222;
+    --card-bg: rgba(255, 255, 255, 0.95);
+}
+
 body {
     margin: 0;
     padding: 20px;
     min-height: 100vh;
     box-sizing: border-box;
     font-family: "Times New Roman", Times, serif;
-    background: linear-gradient(180deg, #7ec8e3, #0a5c8a);
+    background: linear-gradient(180deg, var(--bg-top), var(--bg-bottom));
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
 article.bai-viet {
-    background-color: rgba(255, 255, 255, 0.95);
+    background-color: var(--card-bg);
     width: 820px;
     max-width: 100%;
     border-radius: 10px;
     padding: 28px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
     box-sizing: border-box;
+    overflow: hidden;
 }
 
 article.bai-viet h1 {
@@ -60,9 +69,26 @@ p.than-bai {
 
 p.than-bai::first-letter {
     float: left;
-    color: #0b3d5c;
+    color: var(--primary-color);
     font-size: 3rem;
     font-weight: bold;
     line-height: 0.85;
     padding: 0.1rem 0.4rem 0 0;
+}
+
+@media (max-width: 640px) {
+    body {
+        padding: 12px;
+    }
+
+    article.bai-viet {
+        padding: 18px;
+    }
+
+    .anh-minh-hoa {
+        float: none;
+        width: 100%;
+        max-width: 100%;
+        margin: 0 0 16px;
+    }
 }

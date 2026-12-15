@@ -1,8 +1,15 @@
+:root {
+    --primary-blue: #1565C0;
+    --accent-red: #C62828;
+    --text-color: #111111;
+    --bg-color: #ffffff;
+}
+
 body {
     margin: 0;
     padding: 30px 15px;
     font-family: "Times New Roman", Times, serif;
-    background-color: #ffffff;
+    background-color: var(--bg-color);
     display: flex;
     justify-content: center;
 }
@@ -39,6 +46,11 @@ h1 span {
     border-radius: 8px;
     margin: 16px 0;
     display: block;
+    transition: transform 0.3s ease;
+}
+
+.anh-banner:hover {
+    transform: scale(1.01);
 }
 
 /* Đoạn văn bản */
@@ -62,11 +74,25 @@ p::first-letter {
 
 /* Thanh tiêu đề phụ nền xanh, chữ trắng, căn phải */
 .tieu-de-phu {
-    background-color: #1565C0;
+    background-color: var(--primary-blue);
     color: #ffffff;
     font-size: 16px;
     font-weight: normal;
     text-align: right;
     padding: 8px 14px;
     margin: 22px 0;
+}
+
+@media (max-width: 640px) {
+    body {
+        padding: 16px 12px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .anh-banner {
+        height: 200px;
+    }
 }

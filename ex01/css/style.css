@@ -9,10 +9,18 @@
 
 body {
     margin: 0;
+    padding: 16px;
     min-height: 100vh;
+    box-sizing: border-box;
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
 }
 
 .khung-tho {
@@ -26,8 +34,8 @@ body {
 }
 
 .khung-tho h1 {
-    margin: 0 0 20px;
-    padding: 6px 0;
+    margin: -24px -24px 20px;
+    padding: 10px 16px;
     background: var(--mau-hong);
     color: var(--mau-do);
     font-size: 26px;
@@ -53,4 +61,15 @@ body {
     margin: 20px auto;
     border: none;
     border-top: 1px solid var(--mau-xanh);
+}
+
+@media (max-width: 640px) {
+    .khung-tho {
+        padding: 16px;
+    }
+
+    .khung-tho h1 {
+        margin: -16px -16px 16px;
+        font-size: 22px;
+    }
 }

@@ -1,13 +1,22 @@
+:root {
+    --primary-pink: #C2185B;
+    --label-pink: #FFC0CB;
+    --link-blue: #0000EE;
+}
+
 /* Khung bao ngoài căn giữa trang */
 .khung {
-    width: 750px;
+    width: 100%;
+    max-width: 750px;
     margin: 20px auto;
+    padding: 0 16px;
+    box-sizing: border-box;
     font-family: "Times New Roman", Times, serif;
 }
 
 /* Tiêu đề chính */
 .dong1 h1 {
-    color: #C2185B;
+    color: var(--primary-pink);
     font-size: 26px;
     text-align: center;
     margin: 0 0 22px;
@@ -58,8 +67,19 @@
 
 /* Dòng bản quyền cuối cột phải */
 .ban-quyen {
-    color: #0000EE;
+    color: var(--link-blue);
     text-decoration: underline;
     text-align: center;
     margin-top: 15px;
+}
+
+@media (max-width: 640px) {
+    .bo-cuc-2-cot {
+        grid-template-columns: 1fr;
+    }
+
+    .anh img {
+        max-width: 220px;
+        margin: 0 auto;
+    }
 }
