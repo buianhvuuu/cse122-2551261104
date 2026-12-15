@@ -17,4 +17,6 @@
 | `ex07/` | Bài 07: Trang chương trình khuyến mãi dầu gội Double Rich | HTML5, CSS3 |
 | `ex08/` | Bài 08: Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?" | HTML5, CSS3 |
 | `ex09/` | Bài 09: Trang Hồ sơ cá nhân trực tuyến (CV Online) | HTML5, CSS3 |
+| `ex10/` | Bài 10: Trang Biểu mẫu liên hệ khách hàng (HTML5 Form) | HTML5, CSS3 |
+| `ex11/` | Bài 11: Thư viện ảnh danh thắng Việt Nam (`figure` / `figcaption`) | HTML5, CSS3 |
 | `ex25/` | Bài 25: Trang du lịch với Navbar & Grid | HTML5, CSS3, Bootstrap 5.3 |
