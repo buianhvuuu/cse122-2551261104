@@ -1,3 +1,11 @@
+:root {
+    --primary-blue: #1668C1;
+    --primary-blue-dark: #0d4b91;
+    --bg-page: #f0f4f8;
+    --bg-sidebar: #f4f7fb;
+    --border-light: #d9e2ec;
+}
+
 html {
             scroll-behavior: smooth;
         }
@@ -159,3 +167,22 @@ html {
         .back-to-top a:hover {
             text-decoration: underline;
         }
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    .layout-grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav.sidebar {
+        border-right: none;
+        border-bottom: 1px solid var(--border-light);
+    }
+
+    .article-item {
+        flex-direction: column;
+    }
+}

@@ -1,3 +1,11 @@
+:root {
+    --primary-blue: #1565C0;
+    --primary-dark: #0d3f7a;
+    --bg-page: #f0f4f9;
+    --chip-bg: #e8f1fc;
+    --border-soft: #e3ebf5;
+}
+
 * {
             box-sizing: border-box;
             margin: 0;
@@ -117,3 +125,17 @@
         .danh-sach-lien-ket a:hover {
             color: #0d3f7a;
         }
+
+@media (max-width: 640px) {
+    body {
+        padding: 12px;
+    }
+
+    .the-cv {
+        grid-template-columns: 1fr;
+    }
+
+    .cot-phai {
+        padding: 24px 20px;
+    }
+}
