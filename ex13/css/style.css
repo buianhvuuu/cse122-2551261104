@@ -1,0 +1,79 @@
+:root {
+    --clock-bg: #000000;
+    --panel-bg: #f0f0f0;
+    --card-bg: #ffffff;
+    --greeting-color: #b71c1c;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    padding: 24px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e2e8f0;
+    font-family: "Times New Roman", Georgia, serif;
+}
+
+.khung-chinh {
+    width: 100%;
+    max-width: 480px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.khung-dong-ho {
+    background-color: var(--clock-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.khung-dong-ho img {
+    display: block;
+    height: 64px;
+    width: auto;
+}
+
+.khung-chao {
+    background-color: var(--panel-bg);
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.chao {
+    background-color: var(--card-bg);
+    color: var(--greeting-color);
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    padding: 18px 16px;
+    border-radius: 10px;
+}
+
+@media (max-width: 480px) {
+    .khung-dong-ho {
+        padding: 14px 12px;
+    }
+
+    .khung-dong-ho img {
+        height: 46px;
+    }
+
+    .chao {
+        font-size: 22px;
+        padding: 14px 12px;
+    }
+}
