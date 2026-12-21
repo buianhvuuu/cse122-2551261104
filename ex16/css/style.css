@@ -1,0 +1,168 @@
+:root {
+    --purple-primary: #6d28d9;
+    --purple-hover: #5b21b6;
+    --purple-border: #ede9fe;
+    --delete-bg: #fde2e2;
+    --delete-text: #b91c1c;
+    --text-dark: #1f2937;
+    --text-muted: #9ca3af;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    padding: 24px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background-color: #f5f3ff;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--text-dark);
+}
+
+main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.ung-dung {
+    width: 600px;
+    max-width: 100%;
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+
+.ung-dung header {
+    background-color: var(--purple-primary);
+    color: #ffffff;
+    padding: 18px 24px;
+}
+
+.ung-dung header h1 {
+    font-size: 22px;
+    margin-bottom: 4px;
+}
+
+.ung-dung header p {
+    font-size: 13.5px;
+    opacity: 0.9;
+}
+
+.thanh-nhap {
+    display: flex;
+    gap: 10px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--purple-border);
+}
+
+.thanh-nhap input {
+    flex: 1;
+    padding: 10px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+.thanh-nhap input:focus {
+    border-color: var(--purple-primary);
+}
+
+.thanh-nhap button {
+    padding: 10px 20px;
+    background-color: var(--purple-primary);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.thanh-nhap button:hover {
+    background-color: var(--purple-hover);
+}
+
+.danh-sach {
+    list-style: none;
+}
+
+.danh-sach li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 24px;
+    border-bottom: 1px dashed var(--purple-border);
+    cursor: pointer;
+}
+
+.o-kiem {
+    width: 18px;
+    height: 18px;
+    border: 2px solid var(--purple-primary);
+    border-radius: 4px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.danh-sach li.done .o-kiem {
+    background-color: var(--purple-primary);
+}
+
+.danh-sach li.done .o-kiem::after {
+    content: "✓";
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.ten-viec {
+    flex: 1;
+    font-size: 15px;
+}
+
+.danh-sach li.done .ten-viec {
+    text-decoration: line-through;
+    color: var(--text-muted);
+}
+
+.nut-xoa {
+    background-color: var(--delete-bg);
+    color: var(--delete-text);
+    border: none;
+    border-radius: 6px;
+    padding: 5px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.chan-trang {
+    padding: 14px 24px;
+    font-size: 13.5px;
+    color: #6b7280;
+    background-color: #fafafa;
+}
+
+@media (max-width: 520px) {
+    .thanh-nhap {
+        padding: 14px 16px;
+    }
+
+    .danh-sach li,
+    .chan-trang {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+}
