@@ -22,4 +22,7 @@
 | `ex12/` | Bài 12: Ứng dụng In lịch tờ theo Ngày–Tháng–Năm | HTML5, CSS3, JavaScript |
 | `ex13/` | Bài 13: Đồng hồ số điện tử thời gian thực (`setInterval`) | HTML5, CSS3, JavaScript |
 | `ex14/` | Bài 14: Trang chuyên đề "6 Kỳ quan thiên nhiên Việt Nam" | HTML5, CSS3, JavaScript |
+| `ex15/` | Bài 15: Ứng dụng Máy tính bỏ túi đơn giản (Calculator) | HTML5, CSS3, JavaScript |
+| `ex16/` | Bài 16: Ứng dụng Quản lý danh sách việc cần làm (To-do List) | HTML5, CSS3, JavaScript |
+| `ex17/` | Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation) | HTML5, CSS3, JavaScript |
 | `ex25/` | Bài 25: Trang du lịch với Navbar & Grid | HTML5, CSS3, Bootstrap 5.3 |
