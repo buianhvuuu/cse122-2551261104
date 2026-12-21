@@ -1,0 +1,126 @@
+:root {
+    --bg-page: #fff7ed;
+    --border-card: #fed7aa;
+    --primary-orange: #c2410c;
+    --primary-hover: #9a3412;
+    --valid-green: #16a34a;
+    --error-red: #dc2626;
+    --error-bg: #fef2f2;
+    --text-dark: #1f2937;
+    --text-muted: #6b7280;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    padding: 24px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--bg-page);
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--text-dark);
+}
+
+main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.the-dk {
+    width: 560px;
+    max-width: 100%;
+    background-color: #ffffff;
+    border: 1px solid var(--border-card);
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 10px 26px rgba(194, 65, 12, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.dau-the h1 {
+    color: var(--primary-orange);
+    font-size: 24px;
+    margin-bottom: 4px;
+}
+
+.dau-the p {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.nhom-truong {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.nhom-truong label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nhom-truong input {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.nhom-truong input.ok {
+    border: 2px solid var(--valid-green);
+    background-color: #ffffff;
+}
+
+.nhom-truong input.loi {
+    border: 2px solid var(--error-red);
+    background-color: var(--error-bg);
+}
+
+.tb {
+    font-size: 13px;
+    min-height: 18px;
+}
+
+.tb.ok {
+    color: var(--valid-green);
+}
+
+.tb.loi {
+    color: var(--error-red);
+}
+
+.nut-dang-ky {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--primary-orange);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.nut-dang-ky:hover {
+    background-color: var(--primary-hover);
+}
+
+@media (max-width: 480px) {
+    .the-dk {
+        padding: 20px 16px;
+    }
+}
