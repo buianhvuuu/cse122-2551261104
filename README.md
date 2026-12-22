@@ -28,3 +28,6 @@
 | `ex25/` | Bài 25: Trang du lịch với Navbar & Grid | HTML5, CSS3, Bootstrap 5.3 |
 | `ex26/` | Bài 26: Form đăng ký CLB Lập trình Web | HTML5, CSS3, JavaScript, Bootstrap 6 |
 | `ex27/` | Bài 27: Trang sản phẩm du lịch với Card, Modal & Accordion | HTML5, CSS3, Bootstrap 6 |
+| `ex28/` | Bài 28: Trình chiếu ảnh Carousel & Tabs | HTML5, CSS3, Bootstrap 6 |
+| `ex29/` | Bài 29: Bảng dữ liệu sinh viên & Phân trang | HTML5, CSS3, JavaScript, Bootstrap 6 |
+| `ex30/` | Bài 30: Bảng điều khiển quản trị Admin Dashboard | HTML5, CSS3, Bootstrap 6 |
