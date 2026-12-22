@@ -26,3 +26,5 @@
 | `ex16/` | Bài 16: Ứng dụng Quản lý danh sách việc cần làm (To-do List) | HTML5, CSS3, JavaScript |
 | `ex17/` | Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation) | HTML5, CSS3, JavaScript |
 | `ex25/` | Bài 25: Trang du lịch với Navbar & Grid | HTML5, CSS3, Bootstrap 5.3 |
+| `ex26/` | Bài 26: Form đăng ký CLB Lập trình Web | HTML5, CSS3, JavaScript, Bootstrap 6 |
+| `ex27/` | Bài 27: Trang sản phẩm du lịch với Card, Modal & Accordion | HTML5, CSS3, Bootstrap 6 |
