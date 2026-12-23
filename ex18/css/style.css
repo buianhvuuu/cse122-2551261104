@@ -1,0 +1,120 @@
+:root {
+    --orange-accent: #E65100;
+    --green-accent: #2E7D32;
+    --green-bg: #f4fbf4;
+    --page-bg: #fdfaf5;
+    --text-dark: #222222;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: var(--page-bg);
+    color: var(--text-dark);
+    line-height: 1.65;
+    padding: 28px 16px;
+}
+
+.khung-trang {
+    max-width: 860px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 28px 32px;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+h1 {
+    color: var(--orange-accent);
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 1.25;
+}
+
+h1 span {
+    display: block;
+    font-size: 0.6em;
+    font-weight: 400;
+    margin-top: 4px;
+}
+
+.cot-bai {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    align-items: start;
+    margin-bottom: 24px;
+}
+
+.cot-bai p {
+    text-align: justify;
+    margin-bottom: 14px;
+    font-size: 16px;
+}
+
+.cot-bai p:last-child {
+    margin-bottom: 0;
+}
+
+.cot-bai p:first-of-type::first-letter {
+    float: left;
+    color: var(--orange-accent);
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 0.85;
+    padding: 0.1rem 0.4rem 0 0;
+}
+
+.khung-anh img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.hop-am-thuc {
+    border: 2px solid var(--green-accent);
+    border-radius: 8px;
+    background-color: var(--green-bg);
+    padding: 16px 20px;
+}
+
+.hop-am-thuc h2 {
+    color: var(--green-accent);
+    font-style: italic;
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.hop-am-thuc ul {
+    columns: 2;
+    column-gap: 24px;
+    padding-left: 20px;
+    font-size: 15px;
+}
+
+.hop-am-thuc li {
+    margin-bottom: 6px;
+}
+
+@media (max-width: 700px) {
+    .khung-trang {
+        padding: 20px 16px;
+    }
+
+    .cot-bai {
+        grid-template-columns: 1fr;
+    }
+
+    .hop-am-thuc ul {
+        columns: 1;
+    }
+}
