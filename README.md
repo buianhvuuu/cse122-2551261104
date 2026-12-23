@@ -25,6 +25,8 @@
 | `ex15/` | Bài 15: Ứng dụng Máy tính bỏ túi đơn giản (Calculator) | HTML5, CSS3, JavaScript |
 | `ex16/` | Bài 16: Ứng dụng Quản lý danh sách việc cần làm (To-do List) | HTML5, CSS3, JavaScript |
 | `ex17/` | Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation) | HTML5, CSS3, JavaScript |
+| `ex18/` | Bài 18: Bài viết "Bông điên điển" & Danh sách ẩm thực 2 cột | HTML5, CSS3 |
+| `ex19/` | Bài 19: Trang địa danh "Mũi Né – Huyền bí và quyến rũ" | HTML5, CSS3 |
 | `ex25/` | Bài 25: Trang du lịch với Navbar & Grid | HTML5, CSS3, Bootstrap 5.3 |
 | `ex26/` | Bài 26: Form đăng ký CLB Lập trình Web | HTML5, CSS3, JavaScript, Bootstrap 6 |
 | `ex27/` | Bài 27: Trang sản phẩm du lịch với Card, Modal & Accordion | HTML5, CSS3, Bootstrap 6 |
