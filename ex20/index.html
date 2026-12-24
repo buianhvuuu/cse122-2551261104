@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 20: Phòng thí nghiệm hiệu ứng ảnh với CSS3 &amp; SVG Filter</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="khung-chinh">
+        <section class="khung-anh" aria-label="Khung hiển thị ảnh hiệu ứng">
+            <img id="anh-mau" class="hieu-ung-gray" src="images/hoahong.gif" alt="Hoa hồng" width="260" height="260">
+            <p class="chu-nghe-thuat">Special For You</p>
+        </section>
+
+        <section class="thanh-nut" id="thanh-nut" aria-label="Bảng điều khiển hiệu ứng">
+            <button type="button" class="nut active" data-effect="gray">Gray</button>
+            <button type="button" class="nut" data-effect="xray">Xray</button>
+            <button type="button" class="nut" data-effect="invert">Invert</button>
+            <button type="button" class="nut" data-effect="fliph">FlipH</button>
+            <button type="button" class="nut" data-effect="flipv">FlipV</button>
+            <button type="button" class="nut" data-effect="glow">Glow</button>
+            <button type="button" class="nut" data-effect="shadow">Shadow</button>
+            <button type="button" class="nut" data-effect="boldshadow">Bold Shadow</button>
+            <button type="button" class="nut" data-effect="dropshadow">DropShadow</button>
+            <button type="button" class="nut" data-effect="blur">Blur</button>
+            <button type="button" class="nut" data-effect="wave">Wave</button>
+            <button type="button" class="nut" data-effect="mask">Mask</button>
+            <button type="button" class="nut" data-effect="alpha">Alpha</button>
+        </section>
+    </main>
+
+    <svg width="0" height="0" aria-hidden="true">
+        <filter id="song">
+            <feTurbulence type="fractalNoise" baseFrequency="0.02 0.05" numOctaves="2" result="noise" />
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="12" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+    </svg>
+
+    <script defer src="js/script.js"></script>
+</body>
+</html>
