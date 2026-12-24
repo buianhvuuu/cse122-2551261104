@@ -30,6 +30,8 @@
 | `ex20/` | Bài 20: Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter | HTML5, CSS3, SVG, JavaScript |
 | `ex21/` | Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid Areas | HTML5, CSS3 |
 | `ex22/` | Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | HTML5, CSS3, JavaScript |
+| `ex23/` | Bài 23: Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | HTML5, CSS3 |
+| `ex24/` | Bài 24: Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | HTML5, CSS3 |
 | `ex25/` | Bài 25: Trang du lịch với Navbar & Grid | HTML5, CSS3, Bootstrap 5.3 |
 | `ex26/` | Bài 26: Form đăng ký CLB Lập trình Web | HTML5, CSS3, JavaScript, Bootstrap 6 |
 | `ex27/` | Bài 27: Trang sản phẩm du lịch với Card, Modal & Accordion | HTML5, CSS3, Bootstrap 6 |
